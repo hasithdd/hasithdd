@@ -1,209 +1,202 @@
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=HASITH%20VIKASITHA&fontSize=46&fontColor=00FFE0&animation=fadeIn&fontAlignY=38&desc=%3E%20SYSTEM%20ONLINE%20//%20GENERATIVE%20AI%20ENGINEER&descAlignY=58&descSize=18&descColor=7DF9FF" width="100%"/>
-<br/>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=00FFE0&center=true&vCenter=true&width=800&lines=INITIALIZING+NEURAL+SYSTEMS...;Generative+AI+%2F%2F+Edge+AI+%2F%2F+Voice+AI;R%26D+%E2%86%92+PRODUCTION+%E2%86%92+SCALE;Currently%3A+Final-Year+Research+Mode+%5BACTIVE%5D;Status%3A+Available+for+Select+Collaborations" alt="Typing SVG"/>
-<br/><br/>
- 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-hasith--vikasitha-00FFE0?style=for-the-badge&logo=linkedin&logoColor=0F2027&labelColor=0F2027)](https://www.linkedin.com/in/hasith-vikasitha)
-[![GitHub Personal](https://img.shields.io/badge/GITHUB-hasithdd-00FFE0?style=for-the-badge&logo=github&logoColor=0F2027&labelColor=0F2027)](https://github.com/hasithdd)
-[![GitHub Work](https://img.shields.io/badge/GITHUB__WORK-hdharmarathna-7DF9FF?style=for-the-badge&logo=github&logoColor=0F2027&labelColor=0F2027)](https://github.com/hdharmarathna)
-[![SyncScribe](https://img.shields.io/badge/STARTUP-SyncScribe-FF6EC7?style=for-the-badge&logo=notion&logoColor=0F2027&labelColor=0F2027)](https://www.linkedin.com/company/syncscribe)
- 
-![Profile Views](https://komarev.com/ghpvc/?username=hasithdd&color=00ffe0&style=for-the-badge&label=SCANS+DETECTED)
- 
-</div>
-<br/>
-```
-┌─────────────────────────────────────────────────────────────────────┐
-│  ⚠ NOTE: Operator is currently deep in final-year undergraduate      │
-│  research. Response times may be delayed — mission-critical focus    │
-│  engaged. Async messages preferred.                                  │
-└─────────────────────────────────────────────────────────────────────┘
-```
- 
+<p align="center">
+  <a href="https://tenor.com/view/fly-dragon-gif-27316721">
+    <img src="https://media1.tenor.com/m/IwyPbe6s6WQAAAAd/fly-dragon.gif" width="380" alt="An animated pixel-art dragon flying through a moonlit sky" />
+  </a>
+</p>
+
+<h1 align="center">HASITH VIKASITHA</h1>
+
+<p align="center">
+  <b>Generative AI Engineer · Sri Lanka</b><br />
+  Turning ambitious research into systems people can use.
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&amp;size=17&amp;duration=3200&amp;pause=1200&amp;color=6B8CFF&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=65&amp;lines=GENERATIVE+AI+%2F+VOICE+AI+%2F+EDGE+AI;FROM+RESEARCH+TO+PRODUCTION;BUILD.+EXPERIMENT.+SHIP.+REPEAT." width="850" alt="Generative AI / Voice AI / Edge AI. From research to production. Build, experiment, ship, repeat." />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/hasith-vikasitha"><b>LinkedIn</b></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/hasithdd"><b>Personal GitHub</b></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/hdharmarathna"><b>Work GitHub</b></a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/company/syncscribe"><b>SyncScribe</b></a>
+</p>
+
 ---
- 
-## 🛰️ SYSTEM PROFILE
- 
-```yaml
-> whoami
- 
-identity:      Hasith Vikasitha
-designation:   Generative AI Engineer
-location:      Sri Lanka 🇱🇰
-mode:          [ FINAL-YEAR RESEARCH // ACTIVE ]
- 
-education:
-  - Applied Mathematics, Statistics & Computer Science — University of Colombo
-  - Computer Science — Informatics Institute of Technology (IIT)
- 
-current_ops:   Novolingo.AI @ Mitra AI  — legacy code modernization via GenAI
-side_ops:      SyncScribe — enterprise knowledge system for software teams
-past_ops:      Vega Innovations — Edge AI / Voice AI / Deep Learning R&D
- 
-core_directive: >
-  Translate frontier AI research into production-grade,
-  fault-tolerant, scalable systems.
-```
- 
+
+## 🐉 The builder behind the dragon
+
+I'm **Hasith**, a **Generative AI Engineer** working at the intersection of applied research, full-stack AI engineering, and production systems. I build across **Generative AI, Voice AI, and Edge AI**—from cloud-native services to models running on embedded hardware.
+
+My focus is taking an idea beyond the demo: understanding the research, designing the system, and making it reliable enough to deploy.
+
+- **Working on:** [Novolingo.AI](https://novolingo.ai) at **Mitra AI**—legacy code modernization with Generative AI.
+- **Building:** [SyncScribe](https://www.linkedin.com/company/syncscribe)—an enterprise knowledge system for software teams.
+- **Previously:** **Vega Innovations**—Edge AI, Voice AI, and deep learning R&D.
+- **Research:** Final-year undergraduate research, connecting academic ideas with deployable systems.
+- **Open to:** Select collaborations in GenAI, real-time voice, document intelligence, and Edge AI.
+
+> **Current focus:** Deep in final-year research. Async messages are preferred, and replies may take a little longer.
+
+## 🗺️ My GitHub worlds
+
+**My work is spread across three accounts.** Start here to find the right one.
+
+| Account | Where it fits |
+| :--- | :--- |
+| **[🐉 @hasithdd — Personal](https://github.com/hasithdd)** | Personal projects, experiments, and research repositories |
+| **[⚙️ @hdharmarathna — Work](https://github.com/hdharmarathna)** | My work GitHub account · includes [Python_BP](https://github.com/hdharmarathna/Python_BP) |
+| **[🤖 @hasithvega — Vega](https://github.com/hasithvega)** | My previous work account for Vega Innovations |
+
+## 🔥 Active quests
+
+### Novolingo.AI · Mitra AI
+
+**Generative AI Engineer — AI Full-Stack**
+
+Building a GenAI-powered platform for **legacy code modernization**, with ownership across research, architecture, and production delivery.
+
+- Design and ship end-to-end AI systems, from model integration to production services.
+- Research applied GenAI techniques for legacy code understanding, refactoring, and modernization.
+- Build cloud-native deployment and infrastructure primarily on **AWS**.
+- Connect research prototypes with scalable, fault-tolerant production architectures.
+
+**Focus:** `Generative AI` `Code intelligence` `Full-stack AI` `AWS`
+
+[Explore Novolingo.AI →](https://novolingo.ai)
+
+### SyncScribe · Building now
+
+An **enterprise knowledge system for software teams** that brings **code, documentation, and team context** together. Building as an **SDGP startup at IIT**.
+
+**Focus:** `Enterprise knowledge` `Developer tools` `Team context`
+
+[Follow SyncScribe →](https://www.linkedin.com/company/syncscribe)
+
+## 🧩 Project inventory
+
+### 🔊 NeuTTS-FastAPI
+
+**A practical serving layer for voice synthesis.**
+
+A Dockerized FastAPI wrapper for NeuTTS with **CPU ONNX** and **NVIDIA GPU PyTorch** backends, plus automatic audio stitching. Inspired by KokoroTTS FastAPI.
+
+`Voice AI` `FastAPI` `ONNX` `PyTorch` `Docker`
+
+[Open repository →](https://github.com/hasithdd/NeuTTS-FastAPI)
+
+### 📄 ADE — Agentic Document Extraction
+
+**Turning complex documents into structured information.**
+
+A production FastAPI microservice combining **OCR, layout detection, and agentic reasoning**, with support for multiple LLM providers.
+
+`Document intelligence` `Agentic AI` `OCR` `FastAPI`
+
+[Open repository →](https://github.com/hasithdd/ADE)
+
+### 👁️ DriveEye
+
+**Real-time perception for safer roads.**
+
+A driver-monitoring and road-safety surveillance system using **computer vision deployed at the edge**.
+
+`Computer vision` `Edge AI` `Real-time inference`
+
+[Open repository →](https://github.com/hasithdd/DriveEye)
+
+### 🎙️ VAD-Model-from-Scratch
+
+**Learning the boundary between speech and silence.**
+
+A **BiLSTM voice activity detection model**, trained from scratch on **Google Speech Commands**.
+
+`Voice AI` `BiLSTM` `Deep learning` `Audio`
+
+[Open repository →](https://github.com/hasithdd/VAD-Model-from-Scratch)
+
+### 🎮 AI-for-Games
+
+**Understanding the cost of finding a path.**
+
+Analysis of **time, space, and resource complexity** for pathfinding AI in **Unity**.
+
+`Pathfinding` `Algorithms` `Unity` `Complexity analysis`
+
+[Open repository →](https://github.com/hasithdd/AI-for-Games)
+
+### 🐍 Python_BP · Work account
+
+**A sharper foundation for Python projects.**
+
+Modern Python best practices accelerated with **Rust-based tooling**, hosted on my work account.
+
+`Python` `Rust tooling` `Developer experience`
+
+[Open work repository →](https://github.com/hdharmarathna/Python_BP)
+
+## 🤖 Previous chapter · Vega Innovations
+
+**Trainee AI Engineer — Edge AI / Voice AI / Deep Learning R&D**
+
+Worked on bringing AI out of the lab and into **physical, real-time systems**.
+
+- **Voice intelligence:** Built voice systems for the **Unitree Go2 quadruped robot**.
+- **Embedded deployment:** Deployed Edge AI on **NVIDIA Jetson** and other embedded hardware; contributed to **[VelloPass](https://velloai.net/vellopass/)**.
+- **Inference optimization:** Optimized LLMs and deep learning models with **TensorRT** for resource-constrained environments.
+- **MLOps:** Built real-time pipelines for embedded systems within the NVIDIA hardware and software ecosystem.
+- **Applied R&D:** Bridged model experiments, hardware constraints, and real-world inference.
+
+[Explore my Vega GitHub account →](https://github.com/hasithvega)
+
+## ✨ Skill tree
+
+| Branch | What I build |
+| :--- | :--- |
+| **🤖 Agentic AI** | Multi-agent orchestration, tool-use pipelines, autonomous reasoning |
+| **🎙️ Voice AI** | STT / TTS, streaming inference, low-latency real-time audio |
+| **🔌 Edge AI** | NVIDIA Jetson deployment, embedded optimization, on-device inference |
+| **☁️ Cloud AI** | AWS-native infrastructure and scalable production architectures |
+| **📄 Document intelligence** | Agentic OCR, layout detection, production-grade RAG |
+| **🧪 Applied research** | Translating academic research into deployable systems |
+
+### The toolkit
+
+**AI / ML**  
+`Python` `PyTorch` `TensorFlow` `ONNX` `TensorRT` `LangChain`
+
+**Backend / Cloud**  
+`FastAPI` `Docker` `AWS` `Rust` `C++`
+
+**Edge / Embedded**  
+`NVIDIA Jetson` `Raspberry Pi` `Linux`
+
+**Data / Mathematics**  
+`NumPy` `Pandas` `Polars` `SciPy`
+
+## 🎓 Learning grounds
+
+- **University of Colombo** — Applied Mathematics, Statistics & Computer Science
+- **Informatics Institute of Technology (IIT)** — Computer Science
+
+## 🤝 Build something with me
+
+Interested in **Generative AI, Voice AI, Edge AI, document intelligence, or research-to-production engineering**? I'm open to select collaborations.
+
+**[Let's connect on LinkedIn →](https://www.linkedin.com/in/hasith-vikasitha)**
+
+[Personal GitHub](https://github.com/hasithdd) · [Work GitHub](https://github.com/hdharmarathna) · [Vega GitHub](https://github.com/hasithvega) · [SyncScribe](https://www.linkedin.com/company/syncscribe)
+
 ---
- 
-## 🧭 MISSION LOG — PROFESSIONAL EXPERIENCE
- 
-<table width="100%">
-<tr>
-<td width="12%" align="center"><b>🟢<br/>NOW</b></td>
-<td width="88%">
-### GenAI Engineer — AI Full-Stack · Mitra AI
-**Project: [Novolingo.AI](https://novolingo.ai)** — legacy code modernization platform powered by GenAI
- 
-- Designing and shipping end-to-end AI systems as an **AI Full-Stack Engineer**, from model to production
-- R&D on applied GenAI techniques for automated legacy code understanding, refactoring, and modernization
-- Cloud-native deployment and infrastructure built primarily on **AWS**
-- Owns the full pipeline: research prototyping → system architecture → production rollout
-</td>
-</tr>
-<tr>
-<td align="center"><b>⚪<br/>PRIOR</b></td>
-<td>
-### Trainee AI Engineer — [Vega Innovations](https://github.com/hasithvega)
- 
-- 🎙️ Built **voice intelligence systems** for the Unitree Go2 quadruped robot
-- 🔌 Deployed **Edge AI** on NVIDIA Jetson and other embedded hardware; contributed to **[VelloPass](https://velloai.net/vellopass/)**
-- ⚡ Optimized LLMs and deep learning models with **TensorRT** for real-world, resource-constrained inference
-- 🔄 Built real-time **MLOps pipelines** for embedded systems, deep in the NVIDIA hardware/software ecosystem
-- Focus was heavily **R&D-driven** — pushing models from lab benchmarks to physical, real-time systems
-</td>
-</tr>
-</table>
----
- 
-## ⚙️ SPECIALIZATION MATRIX
- 
-<div align="center">
-| Module | Capability |
-|---|---|
-| 🤖 `AGENTIC_AI` | Multi-agent orchestration, tool-use pipelines, autonomous reasoning |
-| 🎙️ `VOICE_AI` | STT/TTS, streaming inference, low-latency real-time audio pipelines |
-| 🔌 `EDGE_AI` | NVIDIA Jetson, embedded optimization, on-device deployment |
-| ☁️ `CLOUD_AI` | AWS-native AI infrastructure, scalable production architectures |
-| 📄 `DOC_INTELLIGENCE` | Agentic OCR, layout detection, production-grade RAG |
-| 🧪 `RESEARCH_OPS` | Bridging academic research and deployable systems |
- 
-</div>
----
- 
-## 📡 ACTIVE PROJECT ARRAY
- 
-<div align="center">
-<a href="https://github.com/hasithdd/NeuTTS-FastAPI">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=hasithdd&repo=NeuTTS-FastAPI&theme=chartreuse-dark&border_color=00ffe0&border_radius=10"/>
-</a>
-</div>
-**🔊 [NeuTTS-FastAPI](https://github.com/hasithdd/NeuTTS-FastAPI)**
-> Dockerized FastAPI wrapper for NeuTTS — CPU ONNX + NVIDIA GPU PyTorch backends, auto-stitching audio, inspired by KokoroTTS FastAPI.
- 
-**👁️ [DriveEye](https://github.com/hasithdd/DriveEye)**
-> Real-time driver monitoring & road-safety surveillance system. Computer vision, deployed at the edge.
- 
-**📄 [ADE — Agentic Document Extraction](https://github.com/hasithdd/ADE)**
-> Production FastAPI microservice: OCR + layout detection + agentic reasoning, multi-LLM provider support.
- 
-**🎮 [AI-for-Games](https://github.com/hasithdd/AI-for-Games)**
-> Algorithmic complexity analysis (time/space/resource) of pathfinding AI in Unity.
- 
-**🎤 [VAD-Model-from-Scratch](https://github.com/hasithdd/VAD-Model-from-Scratch)**
-> Voice Activity Detection model, BiLSTM architecture, trained from scratch on Google Speech Commands.
- 
-**🐍 [Python_BP](https://github.com/hdharmarathna/Python_BP)** *(work account)*
-> Modern Python best practices accelerated with Rust-based tooling.
- 
-**🧠 [SyncScribe](https://www.linkedin.com/company/syncscribe)** *(building now)*
-> Enterprise knowledge system unifying code, docs, and team context. SDGP startup @ IIT.
- 
----
- 
-## 🧬 TECH STACK — CORE SYSTEMS
- 
-<div align="center">
-**AI / ML**
- 
-![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00FFE0)
-![PyTorch](https://img.shields.io/badge/PyTorch-000000?style=for-the-badge&logo=pytorch&logoColor=00FFE0)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-000000?style=for-the-badge&logo=tensorflow&logoColor=00FFE0)
-![ONNX](https://img.shields.io/badge/ONNX-000000?style=for-the-badge&logo=onnx&logoColor=00FFE0)
-![TensorRT](https://img.shields.io/badge/TensorRT-000000?style=for-the-badge&logo=nvidia&logoColor=00FFE0)
-![LangChain](https://img.shields.io/badge/LangChain-000000?style=for-the-badge&logo=langchain&logoColor=00FFE0)
- 
-**Cloud & Backend**
- 
-![AWS](https://img.shields.io/badge/AWS-000000?style=for-the-badge&logo=amazonaws&logoColor=00FFE0)
-![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=00FFE0)
-![Docker](https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=00FFE0)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=00FFE0)
-![C++](https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=00FFE0)
- 
-**Edge & Embedded**
- 
-![NVIDIA](https://img.shields.io/badge/NVIDIA_Jetson-000000?style=for-the-badge&logo=nvidia&logoColor=00FFE0)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-000000?style=for-the-badge&logo=raspberrypi&logoColor=00FFE0)
-![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=00FFE0)
- 
-**Data & Math**
- 
-![NumPy](https://img.shields.io/badge/NumPy-000000?style=for-the-badge&logo=numpy&logoColor=00FFE0)
-![Pandas](https://img.shields.io/badge/Pandas-000000?style=for-the-badge&logo=pandas&logoColor=00FFE0)
-![SciPy](https://img.shields.io/badge/SciPy-000000?style=for-the-badge&logo=scipy&logoColor=00FFE0)
- 
-</div>
----
- 
-## 📊 TELEMETRY — GITHUB STATS
- 
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=hasithdd&show_icons=true&theme=chartreuse-dark&border_color=00ffe0&border_radius=10&include_all_commits=true&count_private=true&icon_color=00ffe0&title_color=00ffe0" height="180"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hasithdd&layout=compact&theme=chartreuse-dark&border_color=00ffe0&border_radius=10&langs_count=8&title_color=00ffe0" height="180"/>
-<br/>
-<img src="https://streak-stats.demolab.com?user=hasithdd&theme=dark&hide_border=true&background=0F2027&stroke=00ffe0&ring=00ffe0&fire=FF6EC7&currStreakLabel=00ffe0" height="180"/>
-<br/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hasithdd&theme=react-dark&bg_color=0F2027&color=00ffe0&line=00ffe0&point=ffffff&area=true&hide_border=true" width="100%"/>
-</div>
----
- 
-## 🏆 ACHIEVEMENT UNLOCKS
- 
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=hasithdd&theme=discord&no-frame=true&margin-w=4&row=1&column=7"/>
-</div>
----
- 
-## 🔬 SECONDARY NODE — WORK ACCOUNT
- 
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=hdharmarathna&show_icons=true&theme=chartreuse-dark&border_color=FF6EC7&border_radius=10&include_all_commits=true&count_private=true&icon_color=FF6EC7&title_color=FF6EC7" height="180"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hdharmarathna&layout=compact&theme=chartreuse-dark&border_color=FF6EC7&border_radius=10&langs_count=8&title_color=FF6EC7" height="180"/>
-</div>
----
- 
-## 📡 OPEN CHANNELS
- 
-<div align="center">
-| Channel | Link |
-|---|---|
-| 💼 LinkedIn | [hasith-vikasitha](https://www.linkedin.com/in/hasith-vikasitha) |
-| 🐙 GitHub — Personal | [hasithdd](https://github.com/hasithdd) |
-| 🔬 GitHub — Work | [hdharmarathna](https://github.com/hdharmarathna) |
-| 🏢 Startup | [SyncScribe](https://www.linkedin.com/company/syncscribe) |
-| 🤖 Past Ops | [Vega Innovations](https://github.com/hasithvega) |
- 
-</div>
-<br/>
-<div align="center">
-```
-> end_transmission --status=OK
-> "Research today. Production tomorrow. Scale always."
-```
- 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%"/>
-</div>
- 
+
+<p align="center">
+  <b>Research today. Production tomorrow. Scale always.</b><br />
+  <sub>A little fantasy. A lot of engineering.</sub>
+</p>
+
+<p align="center">
+  <sub>Dragon GIF: <a href="https://tenor.com/view/fly-dragon-gif-27316721">Fly Dragon / Jaldarnacio on Tenor</a> · Animated text: <a href="https://github.com/DenverCoder1/readme-typing-svg">Readme Typing SVG</a></sub>
+</p>
