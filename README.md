@@ -1,6 +1,12 @@
 <h1 align="center">Hasith Vikasitha</h1>
-<p align="center">Generative AI Engineer · Sri Lanka</p>
+<p align="center">Generative AI Engineer · Claude Certified 4× · Sri Lanka</p>
 <p align="center"><i>Turning ambitious research into systems people can use.</i></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude%20Certified-4%C3%97-6B8CFF?style=for-the-badge&labelColor=0b1020" alt="Claude Certified 4 times" />
+  <img src="https://img.shields.io/badge/AWS%20Bedrock-Production-6B8CFF?style=for-the-badge&labelColor=0b1020" alt="AWS Bedrock in production" />
+  <img src="https://img.shields.io/badge/SLASSCOM%202026-Best%20Innovative%20Product-6B8CFF?style=for-the-badge&labelColor=0b1020" alt="SLASSCOM National Ingenuity Awards 2026, Best Innovative Product" />
+</p>
 
 <p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=hasithdd"><img src="https://www.gitskins.com/api/section/galaxy?username=hasithdd&theme=midnight&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F126227452%3Fu%3Dd77c35562275463dfbaf5700631dd439d8380252%26v%3D4" alt="hasithdd galaxy visual" /></a>
@@ -18,17 +24,52 @@
   <a href="https://www.linkedin.com/company/syncscribe"><b>SyncScribe</b></a>
 </p>
 
-## Mission briefing
+## Capabilities
 
-I work across **Generative AI, Voice AI, and Edge AI**, from cloud-native services to models running on embedded hardware. My focus is taking an idea beyond the demo: understanding the research, designing the system, and making it reliable enough to deploy.
+I take Generative AI from research to production across **agentic systems, Voice AI, Edge AI, and cloud architecture**. My strength is the full path: understanding the research, designing the system, and making it reliable, governed, and deployable.
 
-- **Working on:** [Novolingo.AI](https://novolingo.ai) at **Mitra AI**, legacy code modernization with Generative AI
-- **Building:** [SyncScribe](https://www.linkedin.com/company/syncscribe), an enterprise knowledge system for software teams
-- **Previously:** **Vega Innovations**, Edge AI, Voice AI, and deep learning R&D
-- **Research:** Final-year undergraduate research, connecting academic ideas with deployable systems
-- **Open to:** Select collaborations in GenAI, real-time voice, document intelligence, and Edge AI
+- **Production AWS Bedrock:** agent orchestration, data enrichment, enterprise integration, Guardrails, and prompt lifecycle management
+- **Agentic workflows:** architecture and implementation of extraction and enrichment pipelines for legacy-system modernization and migration
+- **Synthetic data engineering:** statistically sound, deterministic-rule-driven financial data generation
+- **Full-stack AI delivery:** application logic, APIs, data storage, and cloud infrastructure, end to end
+- **Edge and voice AI:** TensorRT-optimized models on NVIDIA Jetson, real-time voice systems, embedded deployment
+- **Engineering enablement:** Python best practices, code quality, and team knowledge transfer
 
-> **Current focus:** Deep in final-year research. Async messages are preferred, and replies may take a little longer.
+> **Availability:** Final-year research is underway. Async messages are preferred, and replies may take a little longer.
+
+## Certifications and recognition
+
+| | |
+| :--- | :--- |
+| 🎓 **Claude Certified 4×** | Including **Claude Certified Developer** and **Claude Certified Architect** |
+| 🏆 **Best Innovative Product** | **SLASSCOM National Ingenuity Awards 2026**, awarded to **Novolingo.AI**, where I contribute across AI R&D, agentic systems, cloud architecture, and full-stack development |
+
+## Production contributions · Novolingo.AI
+
+**AI Labs, Mitra AI** · [novolingo.ai](https://novolingo.ai)
+*Generative AI Engineer, AI Full-Stack*
+
+### 🧠 AI and agentic workflows
+
+- **Agentic extraction and enrichment:** Owned the architecture and implementation of agentic data extraction and enrichment workflows supporting legacy-system modernization and migration.
+- **Financial data population framework:** Designed a framework that generates realistic personas and transaction data using deterministic rules and statistical methods, preserving financial consistency, long-term statistical balance, and realistic behavioural patterns.
+- **Migration and connectivity on AWS Bedrock:** Built AI-driven migration and connectivity capabilities with a focus on reliable orchestration, data enrichment, and integration with enterprise systems.
+
+### 🛡️ Prompt and guardrail ownership
+
+- **Prompt engineering quality:** Owned prompt quality across agent workflows, including prompt lifecycle management.
+- **Bedrock Guardrails:** Owned guardrail configuration and best practices across agent workflows.
+- **Prompts and guardrails as CI/CD:** Kept prompts and guardrails version-controlled and synchronized with Bedrock's managed prompt infrastructure through CI/CD.
+
+### ☁️ Full-stack and cloud engineering
+
+- Designed and implemented multiple end-to-end product features spanning application logic, APIs, data storage, and cloud infrastructure.
+
+### 🤝 Engineering enablement
+
+- Led internal knowledge-transfer sessions on Python engineering best practices, improving code quality, maintainability, and development standards across the team.
+
+**Focus:** `AWS Bedrock` `Bedrock Guardrails` `Agentic AI` `Prompt lifecycle` `Synthetic data` `Full-stack AI`
 
 ## Brightest stars
 
@@ -46,14 +87,6 @@ I work across **Generative AI, Voice AI, and Edge AI**, from cloud-native servic
 | [🎙️ **VAD-Model-from-Scratch**](https://github.com/hasithdd/VAD-Model-from-Scratch) | BiLSTM voice activity detection model trained from scratch on Google Speech Commands | `Voice AI` `BiLSTM` `Audio` |
 | [🎮 **AI-for-Games**](https://github.com/hasithdd/AI-for-Games) | Time, space, and resource complexity analysis of pathfinding AI in Unity | `Pathfinding` `Algorithms` `Unity` |
 | [🐍 **Python_BP**](https://github.com/hdharmarathna/Python_BP) | Modern Python best practices accelerated with Rust-based tooling (work account) | `Python` `Rust tooling` |
-
-## Active missions
-
-**Novolingo.AI · Mitra AI** — *Generative AI Engineer, AI Full-Stack*
-A GenAI-powered platform for **legacy code modernization**, with ownership across research, architecture, and production delivery. I design and ship end-to-end AI systems, research applied GenAI for code understanding and refactoring, and build cloud-native infrastructure on **AWS**. [Explore Novolingo.AI →](https://novolingo.ai)
-
-**SyncScribe** — *Building now, as an SDGP startup at IIT*
-An **enterprise knowledge system for software teams** that brings code, documentation, and team context together. [Follow SyncScribe →](https://www.linkedin.com/company/syncscribe)
 
 ## Previous mission · Vega Innovations
 
@@ -73,14 +106,16 @@ An **enterprise knowledge system for software teams** that brings code, document
 | Branch | What I build |
 | :--- | :--- |
 | **🤖 Agentic AI** | Multi-agent orchestration, tool-use pipelines, autonomous reasoning |
+| **☁️ Cloud AI** | Production AWS Bedrock, Guardrails, and scalable, AWS-native architectures |
+| **🛡️ AI governance** | Prompt lifecycle management, guardrail policy, prompts and guardrails as CI/CD |
+| **📊 Synthetic data** | Persona and transaction generation with deterministic rules and statistical methods |
+| **📄 Document intelligence** | Agentic OCR, layout detection, production-grade RAG |
 | **🎙️ Voice AI** | STT / TTS, streaming inference, low-latency real-time audio |
 | **🔌 Edge AI** | NVIDIA Jetson deployment, embedded optimization, on-device inference |
-| **☁️ Cloud AI** | AWS-native infrastructure and scalable production architectures |
-| **📄 Document intelligence** | Agentic OCR, layout detection, production-grade RAG |
 | **🧪 Applied research** | Translating academic research into deployable systems |
 
-**AI / ML:** `Python` `PyTorch` `TensorFlow` `ONNX` `TensorRT` `LangChain`
-**Backend / Cloud:** `FastAPI` `Docker` `AWS` `Rust` `C++`
+**AI / ML:** `Python` `Claude` `AWS Bedrock` `Bedrock Guardrails` `PyTorch` `TensorFlow` `ONNX` `TensorRT` `LangChain`
+**Backend / Cloud:** `FastAPI` `Docker` `AWS` `CI/CD` `Rust` `C++`
 **Edge / Embedded:** `NVIDIA Jetson` `Raspberry Pi` `Linux`
 **Data / Math:** `NumPy` `Pandas` `Polars` `SciPy`
 
@@ -105,7 +140,7 @@ My work is spread across three accounts:
   <img src="https://www.gitskins.com/api/section/social?username=hasithdd&theme=midnight&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F126227452%3Fu%3Dd77c35562275463dfbaf5700631dd439d8380252%26v%3D4" alt="hasithdd social visual" />
 </p>
 
-<p align="center">Interested in Generative AI, Voice AI, Edge AI, document intelligence, or research-to-production engineering?<br />
+<p align="center">Interested in agentic AI on AWS Bedrock, Voice AI, Edge AI, document intelligence, or research-to-production engineering?<br />
 <a href="https://www.linkedin.com/in/hasith-vikasitha"><b>Let's connect on LinkedIn →</b></a></p>
 
 <p align="center"><a href="https://github.com/hasithdd">GitHub</a> · <a href="https://github.com/hdharmarathna">Work GitHub</a> · <a href="https://github.com/hasithvega">Vega GitHub</a> · <a href="https://www.linkedin.com/company/syncscribe">SyncScribe</a></p>
